@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Sonu!
 
-<!--
-**SonukumaRRR/Sonukumarrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring **QA Automation Tester** who loves finding bugs and improving software quality.  
+Right now, I am learning **Manual Testing, Java, Selenium, and SQL** to build real testing skills.  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Manual Testing (Test Cases, Bug Reports)
+- Automation Testing (Java + Selenium)
+- SQL (Basic Queries)
+- SDLC & STLC
+- Excel 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Manual Testing Practice (coming soon)
+- Selenium Automation Scripts (coming soon)
+
+## 📫 Connect With Me
+📧 **Email:** [sonukumarr0207@gmail.com](mailto:sonukumarr0207@gmail.com)  
+🔗 **LinkedIn:** [Add Your LinkedIn Link Here]
